@@ -192,7 +192,7 @@ class PortfolioData {
       icon: Icons.email,
     ),
     ContactItem(label: 'Phone', value: '+855 86 206 707', url: 'tel:+85586206707', icon: Icons.call),
-    ContactItem(label: 'Telegram', value: 'ran_samorn', url: 'tel:ran_samorn', icon: Icons.call),
+    ContactItem(label: 'Telegram', value: 'ran_samorn', url: 'tel:@ran_samorn', icon: Icons.call),
     ContactItem(
       label: 'Location',
       value: 'Phnom Penh, Cambodia',
